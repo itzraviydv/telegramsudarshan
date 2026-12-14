@@ -1,292 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trade With Sudharshan — Market Learning Hub</title>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1177141964737463');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1177141964737463&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4544805602460338');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4544805602460338&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Official Study Hub - Gotam Jha</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
   <style>
+    :root {
+      --bg: #f2f5fa;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-tap-highlight-color: transparent;
     }
 
     body {
-      background-color: #0b111e;
-      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #e6eefc 0%, var(--bg) 55%);
+      color: var(--ink);
       min-height: 100vh;
       display: flex;
-      justify-content: center;
       align-items: center;
-      padding: 20px 16px;
+      justify-content: center;
+      padding: 16px;
     }
 
-    /* Main Container Card */
     .card {
-      background: linear-gradient(180deg, #121929 0%, #0d1424 100%);
-      border: 1px solid #1e293b;
-      border-radius: 28px;
       width: 100%;
-      max-width: 380px;
-      padding: 32px 20px 28px;
+      max-width: 400px;
+      background: var(--card);
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+      padding: 26px 20px 22px;
       text-align: center;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
-      position: relative;
     }
 
-    /* Top Badge */
-    .top-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid #7c5826;
-      background: rgba(30, 24, 16, 0.6);
-      color: #e5b364;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
-
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      background-color: #22c55e;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #22c55e;
-    }
-
-    /* Profile Avatar Section */
-    .avatar-wrapper {
-      position: relative;
-      width: 108px;
-      height: 108px;
-      margin: 0 auto 16px;
-    }
-
-    .avatar-img {
-      width: 100%;
-      height: 100%;
-      border-radius: 22px;
-      object-fit: cover;
-      border: 2px solid #334155;
-      display: block;
-      background-color: #1e293b;
-    }
-
-    /* Verified Badge */
-    .verified-badge {
-      position: absolute;
-      bottom: -6px;
-      right: -6px;
-      width: 26px;
-      height: 26px;
-      background: #0284c7;
-      border-radius: 50%;
-      border: 2px solid #0f172a;
+    /* Circular Profile Pic Section */
+    .profile-section {
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      margin-bottom: 16px;
     }
 
-    .verified-badge svg {
-      width: 14px;
-      height: 14px;
-      fill: #ffffff;
-    }
-
-    /* Titles */
-    .mentor-title {
-      color: #f59e0b;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: 0.2px;
+    .avatar-ring {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--accent), #60a5fa);
+      box-shadow: 0 10px 24px rgba(29, 78, 216, 0.18);
       margin-bottom: 12px;
     }
 
-    .main-heading {
-      font-size: 20px;
-      line-height: 1.35;
+    .avatar-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: #dbeafe;
+      border: 3px solid #ffffff;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      color: var(--accent);
+      font-size: 11px;
       font-weight: 700;
-      color: #f8fafc;
-      margin-bottom: 20px;
-      padding: 0 4px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
     }
 
-    /* Pill Badges */
-    .pill-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 25px;
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* 3 Compact Educational Highlights */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #151f32;
-      border: 1px solid #1e2d4a;
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: #cbd5e1;
+    .tile {
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      border-radius: 12px;
+      padding: 10px 6px;
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1e3a8a;
+      line-height: 1.3;
     }
 
-    .pill svg {
-      width: 14px;
-      height: 14px;
-      flex-shrink: 0;
-    }
-
-    /* CTA Button */
+    /* Telegram CTA Button */
     .cta-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       width: 100%;
-      padding: 15px 20px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, #38bdf8 0%, #2563eb 100%);
+      padding: 15px 18px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
       color: #ffffff;
-      font-size: 16px;
-      font-weight: 700;
       text-decoration: none;
-      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(29, 78, 216, 0.28);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
-      cursor: pointer;
     }
 
     .cta-btn:active {
       transform: scale(0.98);
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
     }
 
     .cta-btn svg {
-      width: 22px;
-      height: 22px;
-      fill: #ffffff;
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
     }
 
-    /* Footer Guarantee */
-    .footer-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 18px;
-      font-size: 12px;
+    /* Clear Meta-Friendly Disclaimer */
+    .disclaimer {
+      margin-top: 16px;
+      padding: 10px 12px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
       color: #64748b;
-      font-weight: 500;
+      text-align: center;
     }
 
-    .footer-note svg {
-      width: 14px;
-      height: 14px;
-      fill: #22c55e;
+    .footer-note {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #94a3b8;
+      text-transform: uppercase;
     }
   </style>
 </head>
 <body>
+  <main class="card">
 
-  <div class="card">
-    <!-- Top Pill Badge -->
-    <div class="top-badge">
-      <span class="status-dot"></span>
-      OFFICIAL STUDY HUB
+    <!-- =====================================================
+         PROFILE IMAGE SECTION (GITHUB .JPG / .PNG):
+         Apni photo ko GitHub repo me "profile.jpg" ya "profile.png"
+         naam se upload karein (jahan index.html hai usi folder me).
+         Agar file .png hai to neeche src="profile.png" kar dein.
+         ===================================================== -->
+    <div class="profile-section">
+      <div class="avatar-ring">
+        <img src="sudarshan.jpg" alt="Sudharshan Education Profile" />
+      </div>
+      <span class="badge">Market Education Hub</span>
     </div>
 
-    <!-- ==================== PROFILE IMAGE SECTION ==================== -->
-    <!-- GitHub par apni image upload karke uska naam profile.png rakh dein, ya niche src change karein -->
-    <div class="avatar-wrapper">
-      <img src="gautamm.jpeg" alt="Profile" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'">
-      
-      <!-- Verified Tick Badge -->
-      <div class="verified-badge">
-        <svg viewBox="0 0 24 24">
-          <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-        </svg>
-      </div>
-    </div>
-    <!-- ============================================================== -->
+    <div class="kicker">Learn • Study • Practice</div>
+    <h1>Learn With <span>Sudharshan</span></h1>
+    <p class="subtitle">
+      Build strong fundamentals in market concepts, chart reading basics, and disciplined study habits — one lesson at a time.
+    </p>
 
-    <!-- Subtitle & Title -->
-    <div class="mentor-title">Gotam Jha &bull; Educator &amp; Mentor</div>
-    <h1 class="main-heading">Daily Free Study Notes, PDFs &amp; Exam Updates</h1>
-
-    <!-- Feature Pills -->
-    <div class="pill-container">
-      <div class="pill">
-        <svg fill="none" stroke="#38bdf8" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-        </svg>
-        Handwritten PDFs
-      </div>
-
-      <div class="pill">
-        <svg fill="none" stroke="#fbbf24" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
-        </svg>
-        Daily Quizzes
-      </div>
-
-      <div class="pill">
-        <svg fill="none" stroke="#4ade80" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
-        </svg>
-        Exam Alerts
-      </div>
+    <div class="highlights">
+      <div class="tile">Market<br />Basics</div>
+      <div class="tile">Chart<br />Study</div>
+      <div class="tile">Learning<br />Community</div>
     </div>
 
-    <!-- Telegram CTA Button -->
-    <a href="https://t.me/+GTSuDH43HV80Nzk1" class="cta-btn" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+    <a
+      class="cta-btn"
+      href="https://t.me/+Mv7QJvYWcPVmMmE1"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.94 3.46a1 1 0 0 0-1.05-.17L2.62 10.6a1 1 0 0 0 .06 1.88l4.74 1.58 1.84 5.52a1 1 0 0 0 1.66.4l2.74-2.74 4.54 3.34a1 1 0 0 0 1.56-.58l3.2-15.44a1 1 0 0 0-1.02-1.1ZM9.4 13.7l8.2-6.1-6.52 7.45-.58 2.66-1.1-4.01Z"/>
       </svg>
-      Join Telegram Channel
+      Join Educational Channel
     </a>
 
-    <!-- Trust Footer -->
-    <div class="footer-note">
-      <svg viewBox="0 0 24 24">
-        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-      </svg>
-      100% Free Educational Resources
+    <div class="disclaimer">
+      Strictly for educational and learning purposes only. No financial advice, signals, or guaranteed outcomes are provided.
     </div>
-  </div>
 
+    <div class="footer-note">Learn Smart • Stay Consistent</div>
+
+  </main>
 </body>
 </html>
